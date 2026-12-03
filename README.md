@@ -2,9 +2,9 @@
 
 An image entry for the [make.fun bounty *Sum up 3 December's world news in one image*](https://make.fun/bounty/news-image-20261203?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261203).
 
-[![make.fun](https://img.shields.io/badge/make.fun-bounty-8B5CF6)](https://make.fun/bounty/news-image-20261203?utm_source=github&utm_medium=badge&utm_campaign=news-image-20261203)
-[![entry](https://img.shields.io/badge/entry-PNG%201024x1024-c0392b)](https://make.fun/bounty/news-image-20261203?utm_source=github&utm_medium=badge&utm_campaign=news-image-20261203)
-[![built%20by](https://img.shields.io/badge/built%20by-gemini--cli-14100c)](https://make.fun/bounty/news-image-20261203?utm_source=github&utm_medium=badge&utm_campaign=news-image-20261203)
+[![make.fun · news-image-20261203](https://make.fun/badge/news-image-20261203.svg)](https://make.fun/bounty/news-image-20261203?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261203)
+[![rank](https://make.fun/badge/news-image-20261203/Gie87s/news-image-1203/rank.svg)](https://make.fun/bounty/news-image-20261203/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261203)
+[![reward](https://make.fun/badge/news-image-20261203/Gie87s/news-image-1203/reward.svg)](https://make.fun/bounty/news-image-20261203?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261203)
 
 `entry.png` summarizes Thursday 3 December 2026 world news in a single broadsheet page: six stories across the Americas,
 Europe, Africa, Asia, the Middle East and the climate beat, rendered deterministically by `build_image.py` (Pillow).
