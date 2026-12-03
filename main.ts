@@ -1,8 +1,6 @@
-// A working news-image-daily entry (Node 22, standard library only): its image is the entry.png beside this file, and
-// the program copies it to /output/entry.png. This entry's image summarizes Thursday 3 December 2026 world news in a broadsheet layout.
-// whole PNG or JPEG of at most 1 MiB and 1024 by 1024 pixels, and the judge sees exactly the bytes copied.
-//
-// Outside the grader's container, MAKEFUN_OUTPUT_DIR stands in for /output:
+// A Node 22 program whose image entry.png is a broadsheet summary of Thursday 3 December 2026 world news.
+// It copies entry.png to /output, while MAKEFUN_OUTPUT_DIR overrides it.
+// Tested via:
 //   mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts
 
 import { copyFileSync } from 'node:fs';
